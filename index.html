@@ -7,11 +7,11 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
   <!-- AZA GitHub Pages bridge: frontend tetap di GitHub, data tetap memakai Google Sheets melalui Apps Script API. -->
   <script>
-    window.AZA_API_URL = "TEMPEL_URL_WEB_APP_GOOGLE_APPS_SCRIPT_DI_SINI";
+    window.AZA_API_URL = "https://script.google.com/macros/s/AKfycbwc8LMWvYlGI0C8gUzbcopcGZkVnp0DipvTnkDZbBHmmEiFx9A29A9kBaHg9OywJxV0/exec";
 
     (function () {
       function invokeServer(method, args, success, failure) {
-        var endpoint = String(window.AZA_API_URL || "https://script.google.com/macros/s/AKfycbwc8LMWvYlGI0C8gUzbcopcGZkVnp0DipvTnkDZbBHmmEiFx9A29A9kBaHg9OywJxV0/exec").trim();
+        var endpoint = String(window.AZA_API_URL || "").trim();
         if (!/^https:\/\/script\.google\.com\/macros\/s\//i.test(endpoint)) {
           var err = new Error("URL API Google Apps Script belum diatur. Isi AZA_API_URL di bagian atas file index.html.");
           if (typeof failure === "function") failure(err);
