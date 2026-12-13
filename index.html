@@ -11,7 +11,7 @@
 
     (function () {
       function invokeServer(method, args, success, failure) {
-        var endpoint = String(window.AZA_API_URL || "").trim();
+        var endpoint = String(window.AZA_API_URL || "https://script.google.com/macros/s/AKfycbwc8LMWvYlGI0C8gUzbcopcGZkVnp0DipvTnkDZbBHmmEiFx9A29A9kBaHg9OywJxV0/exec").trim();
         if (!/^https:\/\/script\.google\.com\/macros\/s\//i.test(endpoint)) {
           var err = new Error("URL API Google Apps Script belum diatur. Isi AZA_API_URL di bagian atas file index.html.");
           if (typeof failure === "function") failure(err);
